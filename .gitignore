@@ -1,0 +1,10 @@
+# Local SQLite database — rebuild locally with load_db.py, don't sync as binary
+*.db
+
+# Python
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
+Thumbs.db
